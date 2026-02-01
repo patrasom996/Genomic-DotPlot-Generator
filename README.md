@@ -16,7 +16,7 @@ This tool visualizes sequence similarities between two DNA sequences (FASTA form
 * **Libraries:** `numpy` (Matrix operations), `matplotlib` (Visualization)
 
 ##  Sample Output
-![Dot Plot Example](dotplot_result.png)
+![Dot Plot Example](result.png)
 *Visualizing an alignment with a 10bp sliding window.*
 
 ##  How to Run
@@ -32,4 +32,5 @@ This tool visualizes sequence similarities between two DNA sequences (FASTA form
 
 
 **Somtirtha Patra**
+
 *M.Sc. Bioinformatics Student @ Pondicherry University*
